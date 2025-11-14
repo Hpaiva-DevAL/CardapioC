@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cardápio com Abas — Sabor & Arte</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #fafafa; }
+    .container { max-width: 900px; margin: auto; padding: 20px; }
+    h1 { text-align: center; margin-bottom: 20px; }
+
+    /* Abas */
+    .tabs { display: flex; border-bottom: 2px solid #ddd; overflow-x: auto; }
+    .tab { padding: 12px 20px; cursor: pointer; font-weight: bold; color: #555; white-space: nowrap; }
+    .tab.active { color: #d35400; border-bottom: 3px solid #d35400; }
+
+    /* Conteúdo */
+    .tab-content { display: none; background: #fff; padding: 20px; border-radius: 10px; margin-top: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+    .tab-content.active { display: block; }
+
+    ul { list-style: none; padding: 0; }
+    li { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #eee; }
+    .price { font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🍽️ Cardápio Digital — Sabor & Arte</h1>
+
+    <!-- Abas -->
+    <div class="tabs">
+      <div class="tab active" data-tab="salgados">Salgados</div>
+      <div class="tab" data-tab="doces">Doces</div>
+      <div class="tab" data-tab="bebidas">Bebidas</div>
+    </div>
+
+    <!-- SALGADOS -->
+    <div class="tab-content active" id="salgados">
+      <h2>Salgados</h2>
+      <ul>
+        <li><img src="./img/CoxinhaFrangoTrad.webp" alt="Coxinha de frango (tradicional)" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Coxinha de frango (tradicional)</span><span class="price">R$ 3,50</span></li>
+        <li><img src="./img/CoxinhaFrangoAssada.jpeg" alt="Coxinha de frango (assada)" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Coxinha de frango (assada)</span><span class="price">R$ 4,50</span></li>
+        <li><img src="./img/EsfirraCarne.jpeg" alt="Esfirra de carne" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Esfirra de carne</span><span class="price">R$ 4,00</span></li>
+        <li><img src="./img/EsfirraFrango.jpg" alt="Esfirra de frango" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Esfirra de frango</span><span class="price">R$ 4,00</span></li>
+        <li><img src="./img/EnroladinhoPreQue.jpeg" alt="Enroladinho de presunto e queijo" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Enroladinho de presunto e queijo</span><span class="price">R$ 4,50</span></li>
+        <li><img src="./img/quibeAssad.jpeg" alt="Quibe assado recheado" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Quibe assado recheado</span><span class="price">R$ 5,00</span></li>
+        <li><img src="./img/empada de frango.jpeg" alt="Empada de frango" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Empada de frango</span><span class="price">R$ 5,50</span></li>
+        <li><img src="./img/empadaCamar.jpeg" alt="Empada de camarão" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Empada de camarão</span><span class="price">R$ 7,00</span></li>
+        <li><img src="./img/pastelFornoCarne.jpeg" alt="Pastel de forno (carne)" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Pastel de forno (carne)</span><span class="price">R$ 5,00</span></li>
+        <li><img src="./img/pastelFornoFrango.jpeg" alt="Pastel de forno (frango)" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Pastel de forno (frango)</span><span class="price">R$ 5,00</span></li>
+        <li><img src="./img/PastelFritoCarne.jpeg" alt="Pastel frito (carne)" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Pastel frito (carne)</span><span class="price">R$ 4,00</span></li>
+        <li><img src="./img/pastelFritoQueij.jpeg" alt="Pastel frito (queijo)" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Pastel frito (queijo)</span><span class="price">R$ 4,00</span></li>
+        <li><img src="./img/risoleCarne.jpeg" alt="Risoles de carne" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Risoles de carne</span><span class="price">R$ 3,50</span></li>
+        <li><img src="./img/risolePreQue.jpeg" alt="Risoles de presunto e queijo" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Risoles de presunto e queijo</span><span class="price">R$ 3,50</span></li>
+        <li><img src="./img/BolinhaQueij.jpeg" alt="Bolinha de queijo" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Bolinha de queijo</span><span class="price">R$ 3,00</span></li>
+        <li><img src="./img/MiniKibe.jpeg" alt="Mini kibe (unidade)" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Mini kibe (unidade)</span><span class="price">R$ 1,20</span></li>
+        <li><img src="./img/paoRecCalab.jpeg" alt="Pão recheado com calabresa" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Pão recheado com calabresa</span><span class="price">R$ 6,00</span></li>
+        <li><img src="./img/dadinhoTapioca.jpeg" alt="Dadinhos de tapioca (porção)" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Dadinhos de tapioca (porção)</span><span class="price">R$ 5,50</span></li>
+      </ul>
+    </div>
+
+    <!-- DOCES -->
+    <div class="tab-content" id="doces">
+      <h2>Doces</h2>
+      <ul>
+        <li><img src="./img/brigadeiro.webp" alt="Brigadeiro gourmet" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Brigadeiro gourmet</span><span class="price">R$ 2,50</span></li>
+        <li><img src="./img/beijinho.jpeg" alt="Beijinho tradicional" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Beijinho tradicional</span><span class="price">R$ 2,50</span></li>
+        <li><img src="./img/casadinho.jpeg" alt="Casadinho" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Casadinho</span><span class="price">R$ 3,00</span></li>
+        <li><img src="./img/olhoDSogra.jpeg" alt="Olho de sogra" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Olho de sogra</span><span class="price">R$ 3,00</span></li>
+        <li><img src="./img/miniChurros.jpeg" alt="Mini churros recheado" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Mini churros recheado</span><span class="price">R$ 4,00</span></li>
+        <li><img src="./img/brownie.jpeg" alt="Brownie individual" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Brownie individual</span><span class="price">R$ 5,00</span></li>
+        <li><img src="./img/tortaLimao.jpeg" alt="Torta de limão (fatia)" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Torta de limão (fatia)</span><span class="price">R$ 7,00</span></li>
+        <li><img src="./img/Cheesecake.jpeg" alt="Cheesecake (fatia)" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Cheesecake (fatia)</span><span class="price">R$ 8,50</span></li>
+      </ul>
+    </div>
+
+    <!-- BEBIDAS -->
+    <div class="tab-content" id="bebidas">
+      <h2>Bebidas</h2>
+      <ul>
+        <li><img src="./img/refrig.jpeg" alt="Refrigerante lata" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Refrigerante lata</span><span class="price">R$ 6,00</span></li>
+        <li><img src="./img/sucoDeLaranja.jpeg" alt="Suco natural (laranja)" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Suco natural (laranja)</span><span class="price">R$ 8,00</span></li>
+        <li><img src="./img/sucoDeAcerola.jpeg" alt="Suco natural (acerola)" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Suco natural (acerola)</span><span class="price">R$ 8,00</span></li>
+        <li><img src="./img/agua.jpeg" alt="Água mineral (500ml)" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Água mineral (500ml)</span><span class="price">R$ 3,00</span></li>
+        <li><img src="./img/AguaComGas.jpeg" alt="Água com gás" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Água com gás</span><span class="price">R$ 4,00</span></li>
+        <li><img src="./img/cafeExpresso.jpeg" alt="Café expresso" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Café expresso</span><span class="price">R$ 4,00</span></li>
+        <li><img src="./img/capuccino.jpeg" alt="Cappuccino" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Cappuccino</span><span class="price">R$ 7,00</span></li>
+        <li><img src="./img/chaGeladoLimao.jpeg" alt="Chá gelado (limão)" style="width:60px;height:60px;border-radius:8px;margin-right:10px;"><span>Chá gelado (limão)</span><span class="price">R$ 6,00</span></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <script>
+    const tabs = document.querySelectorAll('.tab');
+    const contents = document.querySelectorAll('.tab-content');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        contents.forEach(c => c.classList.remove('active'));
+
+        tab.classList.add('active');
+        document.getElementById(tab.dataset.tab).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
